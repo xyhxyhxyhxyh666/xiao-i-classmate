@@ -1,0 +1,219 @@
+2026-03-07 14:02:09,112 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-07 14:02:09,112 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 扫地机器人在我所在地区的环境下如何保养？
+2026-03-07 14:02:14,712 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-03-07 14:02:14,712 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-07 14:02:14,713 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-07 14:02:14,714 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-07 14:02:14,714 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 杭州
+2026-03-07 14:02:17,987 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-07 14:02:17,987 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '杭州'}
+2026-03-07 14:02:17,988 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-07 14:02:17,989 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-07 14:02:17,990 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 城市杭州天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-03-07 14:02:21,674 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-07 14:02:21,674 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '杭州气候 扫地机器人 保养 湿度50% 温度26度'}
+2026-03-07 14:02:25,154 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-07 14:02:25,156 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-07 14:02:25,156 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 在杭州气候条件下，当环境湿度为50%、温度为26℃时，属于扫地机器人适宜的工作环境，建议定期清理尘盒、滚刷和滤网，避免潮湿环境下滋生细菌或影响电机性能，确保设备正常运行。
+2026-03-07 14:20:06,316 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-07 14:20:06,316 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我该如何使用扫地机器人？
+2026-03-07 14:20:08,827 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-07 14:20:08,827 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人使用方法'}
+2026-03-07 14:20:11,823 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-07 14:20:13,466 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-07 14:20:13,466 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 扫地机器人使用方法包括：首次使用前需充电，安装边刷和尘盒；通过按键或手机APP启动清扫；定期清理尘盒、滤网和滚刷；避免在潮湿或有电线散落的地面使用；电量不足时会自动返回充电座充电。
+2026-03-07 14:26:11,399 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-07 14:26:11,400 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我有一只狗
+2026-03-07 14:26:13,154 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-07 14:26:13,155 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人 养狗家庭 使用建议'}
+2026-03-07 14:26:16,630 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-07 14:26:18,771 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-07 14:26:18,772 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 养狗家庭使用扫地机器人时，应选择吸力强、防缠绕设计的型号，优先考虑具备自动集尘和防毛发缠绕功能的产品；定期清理滚刷和滤网，避免宠物毛发堵塞；使用前收好地面小物件及宠物食盆，防止误吸或打翻；部分机型支持智能避障，可有效避开宠物排泄物。
+2026-03-07 14:26:32,355 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-07 14:26:32,357 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我还有一只猫
+2026-03-07 14:26:39,756 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-07 14:26:39,758 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '有猫的家庭使用扫地机器人注意事项'}
+2026-03-07 14:26:45,751 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-07 14:26:47,830 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-07 14:26:47,830 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 有猫的家庭使用扫地机器人时，应注意清理机器人的滚刷和边刷，防止猫毛缠绕；及时清空尘盒，避免异味和细菌滋生；确保机器人不会吸入猫砂或猫粮；使用前收好猫咪的玩具和小物件，防止卡住机器；部分机型具备防缠绕设计或APP提醒功能，可优先选择。
+2026-03-07 14:27:13,831 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-07 14:27:13,832 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我一共有几只宠物？
+2026-03-07 14:32:16,083 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-07 14:32:16,083 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我有一只狗
+2026-03-07 14:32:30,475 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-07 14:32:30,476 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我还有一只猫
+2026-03-07 14:32:49,071 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-07 14:32:49,072 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我一共有几只宠物？
+2026-03-07 14:41:21,865 - agent - INFO - conversation_history.py:21 - [ConversationHistory] 创建存储目录: C:\Users\Admin\Desktop\RAG\AgentProject\conversation_history
+2026-03-07 14:41:21,868 - agent - INFO - conversation_history.py:21 - [ConversationHistory] 创建存储目录: C:\Users\Admin\Desktop\RAG\AgentProject\test_conversation_history
+2026-03-07 14:41:21,869 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 test_user_001 无历史记录
+2026-03-07 14:41:21,871 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 test_user_001 无历史记录
+2026-03-07 14:41:21,873 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 1 条
+2026-03-07 14:41:21,883 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 1 条
+2026-03-07 14:41:21,886 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 2 条
+2026-03-07 14:41:21,898 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 2 条
+2026-03-07 14:41:21,899 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 3 条
+2026-03-07 14:41:21,912 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 3 条
+2026-03-07 14:41:21,914 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:41:21,925 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:41:21,926 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:41:21,928 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:41:47,348 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:42:05,304 - agent - INFO - conversation_history.py:21 - [ConversationHistory] 创建存储目录: C:\Users\Admin\Desktop\RAG\AgentProject\test_conversation_history
+2026-03-07 14:42:05,306 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 test_user_001 无历史记录
+2026-03-07 14:42:05,306 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 test_user_001 无历史记录
+2026-03-07 14:42:05,309 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 1 条
+2026-03-07 14:42:05,319 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 1 条
+2026-03-07 14:42:05,322 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 2 条
+2026-03-07 14:42:05,333 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 2 条
+2026-03-07 14:42:05,334 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 3 条
+2026-03-07 14:42:05,346 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 3 条
+2026-03-07 14:42:05,349 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:42:05,359 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:42:05,361 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:42:05,362 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:42:05,364 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 4 条
+2026-03-07 14:42:05,366 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 5 条
+2026-03-07 14:42:05,377 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 5 条
+2026-03-07 14:42:05,378 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 6 条
+2026-03-07 14:42:05,392 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 6 条
+2026-03-07 14:42:05,393 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 7 条
+2026-03-07 14:42:05,404 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 7 条
+2026-03-07 14:42:05,407 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 8 条
+2026-03-07 14:42:05,420 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 8 条
+2026-03-07 14:42:05,421 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 9 条
+2026-03-07 14:42:05,434 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 9 条
+2026-03-07 14:42:05,437 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 10 条
+2026-03-07 14:42:05,448 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 10 条
+2026-03-07 14:42:05,450 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 11 条
+2026-03-07 14:42:05,469 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 11 条
+2026-03-07 14:42:05,471 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 12 条
+2026-03-07 14:42:05,488 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 12 条
+2026-03-07 14:42:05,489 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 13 条
+2026-03-07 14:42:05,502 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 13 条
+2026-03-07 14:42:05,503 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 14 条
+2026-03-07 14:42:05,516 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 14 条
+2026-03-07 14:42:05,517 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 15 条
+2026-03-07 14:42:05,530 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 15 条
+2026-03-07 14:42:05,532 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 16 条
+2026-03-07 14:42:05,545 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 16 条
+2026-03-07 14:42:05,546 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 17 条
+2026-03-07 14:42:05,558 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 17 条
+2026-03-07 14:42:05,561 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 18 条
+2026-03-07 14:42:05,572 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 18 条
+2026-03-07 14:42:05,574 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 19 条
+2026-03-07 14:42:05,588 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 19 条
+2026-03-07 14:42:05,592 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 20 条
+2026-03-07 14:42:05,603 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 20 条
+2026-03-07 14:42:05,606 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 21 条
+2026-03-07 14:42:05,619 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 21 条
+2026-03-07 14:42:05,623 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 22 条
+2026-03-07 14:42:05,635 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 22 条
+2026-03-07 14:42:05,638 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 23 条
+2026-03-07 14:42:05,652 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 23 条
+2026-03-07 14:42:05,654 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 24 条
+2026-03-07 14:42:05,667 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 24 条
+2026-03-07 14:42:05,668 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 25 条
+2026-03-07 14:42:05,681 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 25 条
+2026-03-07 14:42:05,684 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 26 条
+2026-03-07 14:42:05,697 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 26 条
+2026-03-07 14:42:05,700 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 27 条
+2026-03-07 14:42:05,711 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 27 条
+2026-03-07 14:42:05,714 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 28 条
+2026-03-07 14:42:05,726 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 28 条
+2026-03-07 14:42:05,729 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 29 条
+2026-03-07 14:42:05,742 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 29 条
+2026-03-07 14:42:05,745 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 30 条
+2026-03-07 14:42:05,758 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 30 条
+2026-03-07 14:42:05,761 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 31 条
+2026-03-07 14:42:05,774 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 31 条
+2026-03-07 14:42:05,776 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 32 条
+2026-03-07 14:42:05,789 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 32 条
+2026-03-07 14:42:05,790 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 33 条
+2026-03-07 14:42:05,804 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 33 条
+2026-03-07 14:42:05,806 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 34 条
+2026-03-07 14:42:05,817 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 34 条
+2026-03-07 14:42:05,818 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 35 条
+2026-03-07 14:42:05,830 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 35 条
+2026-03-07 14:42:05,834 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 36 条
+2026-03-07 14:42:05,845 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 36 条
+2026-03-07 14:42:05,848 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 37 条
+2026-03-07 14:42:05,870 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 37 条
+2026-03-07 14:42:05,873 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 38 条
+2026-03-07 14:42:05,886 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 38 条
+2026-03-07 14:42:05,889 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 39 条
+2026-03-07 14:42:05,901 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 39 条
+2026-03-07 14:42:05,904 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:05,914 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:05,916 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:05,925 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:05,925 - agent - INFO - conversation_history.py:70 - [ConversationHistory] 历史记录从 42 条修剪为 40 条
+2026-03-07 14:42:05,927 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:05,936 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:05,938 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:05,945 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:05,947 - agent - INFO - conversation_history.py:70 - [ConversationHistory] 历史记录从 42 条修剪为 40 条
+2026-03-07 14:42:05,948 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:05,958 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:05,959 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:05,968 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:05,968 - agent - INFO - conversation_history.py:70 - [ConversationHistory] 历史记录从 42 条修剪为 40 条
+2026-03-07 14:42:05,970 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:05,979 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:05,980 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:05,990 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:05,991 - agent - INFO - conversation_history.py:70 - [ConversationHistory] 历史记录从 42 条修剪为 40 条
+2026-03-07 14:42:05,992 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:06,000 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:06,004 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:06,012 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:06,012 - agent - INFO - conversation_history.py:70 - [ConversationHistory] 历史记录从 42 条修剪为 40 条
+2026-03-07 14:42:06,014 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:06,023 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:06,025 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:06,034 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:06,034 - agent - INFO - conversation_history.py:70 - [ConversationHistory] 历史记录从 42 条修剪为 40 条
+2026-03-07 14:42:06,037 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:06,045 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:06,048 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:06,058 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 41 条
+2026-03-07 14:42:06,058 - agent - INFO - conversation_history.py:70 - [ConversationHistory] 历史记录从 42 条修剪为 40 条
+2026-03-07 14:42:06,059 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:06,069 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:06,070 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 test_user_001 的历史记录，共 40 条
+2026-03-07 14:42:06,137 - agent - INFO - conversation_history.py:95 - [ConversationHistory] 清空用户 test_user_001 的历史记录
+2026-03-07 14:42:06,139 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 test_user_001 无历史记录
+2026-03-07 14:42:06,139 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 user_001 无历史记录
+2026-03-07 14:42:06,142 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 user_001 的历史记录，共 1 条
+2026-03-07 14:42:06,142 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 user_002 无历史记录
+2026-03-07 14:42:06,144 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 user_002 的历史记录，共 1 条
+2026-03-07 14:42:06,153 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 user_001 的历史记录，共 1 条
+2026-03-07 14:42:06,163 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 user_002 的历史记录，共 1 条
+2026-03-07 14:42:06,163 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 user_001 的历史记录，共 1 条
+2026-03-07 14:42:06,164 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 user_001 的历史记录，共 2 条
+2026-03-07 14:42:06,174 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 user_001 的历史记录，共 2 条
+2026-03-07 14:42:06,214 - agent - INFO - conversation_history.py:95 - [ConversationHistory] 清空用户 user_001 的历史记录
+2026-03-07 14:42:06,242 - agent - INFO - conversation_history.py:95 - [ConversationHistory] 清空用户 user_002 的历史记录
+2026-03-07 14:44:54,675 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 1001 无历史记录
+2026-03-07 14:45:25,890 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 1001 无历史记录
+2026-03-07 14:45:25,893 - agent - INFO - conversation_history.py:32 - [ConversationHistory] 用户 1001 无历史记录
+2026-03-07 14:45:25,897 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 1001 的历史记录，共 1 条
+2026-03-07 14:45:25,913 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 1001 的历史记录，共 1 条
+2026-03-07 14:45:26,206 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有2条消息。
+2026-03-07 14:45:26,208 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我有一只狗，你只需要回答好的就行
+2026-03-07 14:45:29,431 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 1001 的历史记录，共 1 条
+2026-03-07 14:45:29,432 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 1001 的历史记录，共 2 条
+2026-03-07 14:45:43,692 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 1001 的历史记录，共 2 条
+2026-03-07 14:45:43,695 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 1001 的历史记录，共 3 条
+2026-03-07 14:45:43,710 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 1001 的历史记录，共 3 条
+2026-03-07 14:45:44,040 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-07 14:45:44,040 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我还有一只猫，你只需要回答好的就行
+2026-03-07 14:45:45,075 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 1001 的历史记录，共 3 条
+2026-03-07 14:45:45,077 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 1001 的历史记录，共 4 条
+2026-03-07 14:46:09,929 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 1001 的历史记录，共 4 条
+2026-03-07 14:46:09,931 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 1001 的历史记录，共 5 条
+2026-03-07 14:46:09,949 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 1001 的历史记录，共 5 条
+2026-03-07 14:46:10,250 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-07 14:46:10,253 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我一共有几只宠物？只要回答个数
+2026-03-07 14:46:11,359 - agent - INFO - conversation_history.py:38 - [ConversationHistory] 加载用户 1001 的历史记录，共 5 条
+2026-03-07 14:46:11,362 - agent - INFO - conversation_history.py:54 - [ConversationHistory] 保存用户 1001 的历史记录，共 6 条
