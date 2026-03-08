@@ -108,6 +108,8 @@ streamlit run app.py
 
 ### 2. 界面操作
 
+![image-20260308160946543](C:\Users\Admin\AppData\Roaming\Typora\typora-user-images\image-20260308160946543.png)
+
 - **选择用户ID**：在侧边栏选择一个用户ID，保持会话连续性
 - **输入问题**：在聊天输入框中输入您的问题
 - **查看记忆状态**：侧边栏会显示当前的记忆状态
