@@ -214,3 +214,6 @@ requests.exceptions.ProxyError: HTTPSConnectionPool(host='dashscope.aliyuncs.com
 2026-03-08 15:44:54,413 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\别克昂科拉说明书.pdf内容已经存在知识库内，跳过
 2026-03-08 15:44:54,418 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\小爱音箱说明书.pdf内容已经存在知识库内，跳过
 2026-03-08 15:44:54,485 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\汉L DM用户手册261030.pdf内容已经存在知识库内，跳过
+2026-03-08 15:57:28,082 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\别克昂科拉说明书.pdf内容已经存在知识库内，跳过
+2026-03-08 15:57:28,086 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\小爱音箱说明书.pdf内容已经存在知识库内，跳过
+2026-03-08 15:57:28,150 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\汉L DM用户手册261030.pdf内容已经存在知识库内，跳过
