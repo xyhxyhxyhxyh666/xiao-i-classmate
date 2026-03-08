@@ -1,0 +1,30 @@
+# 项目依赖包
+
+# Web界面
+streamlit
+
+# LangChain核心
+langchain_core
+langchain_chroma
+langchain_text_splitters
+langchain_community
+
+# PDF处理
+pypdf
+
+# 向量存储
+chromadb
+
+# 配置管理
+pyyaml
+
+# 日志处理
+logging
+
+# 其他依赖
+python-dotenv
+
+# 可选依赖（根据实际使用的模型）
+# openai
+# anthropic
+# google-generativeai
