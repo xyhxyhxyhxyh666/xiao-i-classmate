@@ -172,11 +172,9 @@ streamlit run app.py
 1. **PDF文件无法加载**
    - 检查 `data/` 目录权限
    - 确保PyPDF库已正确安装
-
 2. **记忆功能不工作**
    - 检查 `conversation_history/` 目录权限
    - 确保用户ID选择正确
-
 3. **向量库检索无结果**
    - 检查 `data/` 目录是否有文件
    - 查看日志文件了解加载情况
