@@ -217,3 +217,7 @@ requests.exceptions.ProxyError: HTTPSConnectionPool(host='dashscope.aliyuncs.com
 2026-03-08 15:57:28,082 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\别克昂科拉说明书.pdf内容已经存在知识库内，跳过
 2026-03-08 15:57:28,086 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\小爱音箱说明书.pdf内容已经存在知识库内，跳过
 2026-03-08 15:57:28,150 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\汉L DM用户手册261030.pdf内容已经存在知识库内，跳过
+2026-03-08 16:00:48,705 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\别克昂科拉说明书.pdf内容已经存在知识库内，跳过
+2026-03-08 16:00:48,710 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\小爱音箱说明书.pdf内容已经存在知识库内，跳过
+2026-03-08 16:00:48,775 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\汉L DM用户手册261030.pdf内容已经存在知识库内，跳过
+2026-03-08 16:01:02,648 - agent - INFO - memory_manager.py:255 - [DualLayerMemory] 清空用户 1001 的所有记忆
