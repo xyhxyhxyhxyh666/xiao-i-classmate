@@ -11,10 +11,12 @@ import os
 
 class VectorStoreService:
     def __init__(self):
+        # 使用绝对路径，避免因工作目录不同导致创建多个向量存储库
+        persist_dir = get_abs_path(chroma_conf["persist_directory"])
         self.vector_store = Chroma(
             collection_name=chroma_conf["collection_name"],
             embedding_function=embed_model,
-            persist_directory=chroma_conf["persist_directory"],
+            persist_directory=persist_dir,
         )
 
         self.spliter = RecursiveCharacterTextSplitter(
