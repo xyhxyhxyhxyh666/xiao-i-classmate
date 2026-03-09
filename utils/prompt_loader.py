@@ -45,6 +45,20 @@ def load_report_prompts():
         raise e
 
 
+def load_memory_compress_prompts():
+    try:
+        memory_compress_prompt_path = get_abs_path(prompts_conf["memory_compress_prompt_path"])
+    except KeyError as e:
+        logger.error(f"[load_memory_compress_prompts]在yaml配置项中没有memory_compress_prompt_path配置项")
+        raise e
+
+    try:
+        return open(memory_compress_prompt_path, "r", encoding="utf-8").read()
+    except Exception as e:
+        logger.error(f"[load_memory_compress_prompts]解析记忆压缩提示词出错，{str(e)}")
+        raise e
+
+
 if __name__ == '__main__':
     print(load_report_prompts())
 

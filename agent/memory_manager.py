@@ -4,6 +4,7 @@ from datetime import datetime
 from typing import List, Dict, Any, Tuple, Optional
 from utils.path_tool import get_abs_path
 from utils.logger_handler import logger
+from utils.prompt_loader import load_memory_compress_prompts
 from model.factory import chat_model
 from langchain_core.messages import HumanMessage, SystemMessage
 
@@ -37,7 +38,7 @@ class DualLayerMemoryManager:
     def _get_summary_file_path(self, user_id: str) -> str:
         """获取用户摘要文件路径"""
         return os.path.join(self.storage_dir, f"{user_id}_summary.json")
-    
+
     def load_history(self, user_id: str) -> List[Dict[str, Any]]:
         """加载用户的完整对话历史"""
         file_path = self._get_user_file_path(user_id)
@@ -52,7 +53,8 @@ class DualLayerMemoryManager:
         except Exception as e:
             logger.error(f"[DualLayerMemory] 加载历史记录失败: {e}")
             return []
-    
+
+    # TODO：历史会话记录过大，后期采用数据库存储或者分片存储
     def load_summary(self, user_id: str) -> Dict[str, Any]:
         """加载用户的长期摘要"""
         file_path = self._get_summary_file_path(user_id)
@@ -156,21 +158,12 @@ class DualLayerMemoryManager:
             for msg in messages
         ])
         
-        # 构建压缩提示词
-        compress_prompt = f"""请将以下对话历史压缩成结构化摘要。摘要需要包含：
-1. 用户的核心需求和问题
-2. 助手提供的关键建议和解决方案
-3. 重要的上下文信息（如用户位置、设备型号等）
-4. 未解决的遗留问题（如果有）
-
-请用简洁的语言总结，保留关键信息，去除冗余内容。
-
-对话历史：
-{conversation_text}
-
-结构化摘要："""
-        
         try:
+            # 加载压缩提示词
+            compress_prompt_template = load_memory_compress_prompts()
+            # 替换模板中的对话文本
+            compress_prompt = compress_prompt_template.format(conversation_text=conversation_text)
+            
             # 调用 LLM 生成摘要
             response = chat_model.invoke([HumanMessage(content=compress_prompt)])
             summary = response.content.strip()

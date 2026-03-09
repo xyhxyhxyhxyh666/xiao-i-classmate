@@ -5,7 +5,7 @@ from rag.rag_service import RagSummarizeService
 import random
 from utils.config_handler import agent_conf
 from utils.path_tool import get_abs_path
-from agent.conversation_history import conversation_manager
+# from agent.conversation_history import conversation_manager
 from agent.memory_manager import memory_manager
 
 rag = RagSummarizeService()
@@ -104,10 +104,16 @@ def get_conversation_summary() -> str:
     user_id = _get_user_id()
     
     # 获取历史摘要
-    summary = conversation_manager.get_history_summary(user_id, max_length=800)
+    memory = memory_manager.get_memory_for_llm(user_id)
+    summary = memory.get("long_term_summary", "")
     
+    # 如果没有长期摘要，使用短期记忆
     if not summary:
-        return "当前无历史对话记录"
+        short_term = memory.get("short_term_memory", [])
+        if short_term:
+            summary = "\n".join([f"{'用户' if msg['role'] == 'user' else '助手'}: {msg['content']}" for msg in short_term])
+        else:
+            return "当前无历史对话记录"
     
     # 精炼总结
     refined_summary = f"【历史对话摘要】\n{summary}\n【摘要结束】"
@@ -120,7 +126,7 @@ def get_conversation_summary() -> str:
 def get_conversation_history() -> str:
     """获取当前用户的完整对话历史"""
     user_id = _get_user_id()
-    history = conversation_manager.load_history(user_id)
+    history = memory_manager.load_history(user_id)
     
     if not history:
         return "当前无历史对话记录"

@@ -221,3 +221,14 @@ requests.exceptions.ProxyError: HTTPSConnectionPool(host='dashscope.aliyuncs.com
 2026-03-08 16:00:48,710 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\小爱音箱说明书.pdf内容已经存在知识库内，跳过
 2026-03-08 16:00:48,775 - agent - INFO - vector_store.py:74 - [加载知识库]C:\Users\Admin\Desktop\RAG\AgentProject\data\汉L DM用户手册261030.pdf内容已经存在知识库内，跳过
 2026-03-08 16:01:02,648 - agent - INFO - memory_manager.py:255 - [DualLayerMemory] 清空用户 1001 的所有记忆
+2026-03-08 16:21:46,897 - agent - INFO - memory_manager.py:178 - [DualLayerMemory] LLM 压缩摘要完成，长度: 278
+2026-03-08 16:21:46,899 - agent - INFO - memory_manager.py:91 - [DualLayerMemory] 保存用户 1003 的摘要
+2026-03-08 16:21:46,900 - agent - INFO - memory_manager.py:149 - [DualLayerMemory] 用户 1003 长期摘要已更新，覆盖 8 轮对话
+2026-03-08 16:21:46,902 - agent - INFO - memory_manager.py:80 - [DualLayerMemory] 保存用户 1003 的历史记录，共 23 条
+2026-03-08 16:21:47,953 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有2条消息。
+2026-03-08 16:21:47,955 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 给我写一首诗
+2026-03-08 16:22:02,595 - agent - INFO - memory_manager.py:178 - [DualLayerMemory] LLM 压缩摘要完成，长度: 272
+2026-03-08 16:22:02,596 - agent - INFO - memory_manager.py:91 - [DualLayerMemory] 保存用户 1003 的摘要
+2026-03-08 16:22:02,597 - agent - INFO - memory_manager.py:149 - [DualLayerMemory] 用户 1003 长期摘要已更新，覆盖 9 轮对话
+2026-03-08 16:22:02,600 - agent - INFO - memory_manager.py:80 - [DualLayerMemory] 保存用户 1003 的历史记录，共 24 条
+2026-03-08 16:44:30,224 - agent - INFO - memory_manager.py:255 - [DualLayerMemory] 清空用户 1003 的所有记忆
