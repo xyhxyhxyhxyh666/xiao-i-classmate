@@ -5,7 +5,6 @@ from rag.rag_service import RagSummarizeService
 import random
 from utils.config_handler import agent_conf
 from utils.path_tool import get_abs_path
-# from agent.conversation_history import conversation_manager
 from agent.memory_manager import memory_manager
 
 rag = RagSummarizeService()
